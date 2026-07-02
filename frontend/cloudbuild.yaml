@@ -1,0 +1,18 @@
+steps:
+  - name: gcr.io/cloud-builders/docker
+    args:
+      - build
+      - "--build-arg"
+      - "REACT_APP_BACKEND_URL=${_BACKEND_URL}"
+      - "-t"
+      - "${_IMAGE}"
+      - "."
+  - name: gcr.io/cloud-builders/docker
+    args: ["push", "${_IMAGE}"]
+images:
+  - "${_IMAGE}"
+options:
+  logging: CLOUD_LOGGING_ONLY
+substitutions:
+  _BACKEND_URL: ""
+  _IMAGE: ""

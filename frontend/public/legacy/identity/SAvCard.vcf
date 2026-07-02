@@ -1,0 +1,13 @@
+BEGIN:VCARD
+VERSION:4.0
+FN:Shakir Ali
+TEL;TYPE=work,voice;VALUE=uri:tel:+971 56 222 3944
+EMAIL:shakir@effortz.com
+ADR;TYPE=work;LABEL="PO Box 63479, Abu Dhabi   UAE":;;PO Box 63479,;Abu Dhabi;;;UAE
+URL:https://effortz.com/identity/sa
+ORG:Efforts Solution P Ltd
+TITLE:ICT/ELV Projects & Sales Technician
+PRODID:-//BBros LLC//bvCard.com 2.0.1//EN
+item1.URL;type=pref:bvCard.com
+item1.X-ABLabel:vCard generator
+END:VCARD

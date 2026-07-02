@@ -1,0 +1,1643 @@
+{
+  "excludedPages": [
+    {
+      "route": "/pagenotfound",
+      "source": "pagenotfound.aspx",
+      "reason": "utility/test page"
+    },
+    {
+      "route": "/feedbacksuccess",
+      "source": "feedbacksuccess.aspx",
+      "reason": "utility/test page"
+    },
+    {
+      "route": "/google3987979288910307",
+      "source": "google3987979288910307.html",
+      "reason": "utility/test page"
+    },
+    {
+      "route": "/HTMLPage1",
+      "source": "HTMLPage1.html",
+      "reason": "utility/test page"
+    },
+    {
+      "route": "/pagenotfound",
+      "source": "pagenotfound.aspx",
+      "reason": "utility/test page"
+    },
+    {
+      "route": "/service/test",
+      "source": "service/test.aspx",
+      "reason": "utility/test page"
+    },
+    {
+      "route": "/test",
+      "source": "test.aspx",
+      "reason": "utility/test page"
+    },
+    {
+      "route": "/tester",
+      "source": "tester.aspx",
+      "reason": "utility/test page"
+    },
+    {
+      "route": "/thankyou",
+      "source": "thankyou.aspx",
+      "reason": "utility/test page"
+    },
+    {
+      "route": "/Web2Lead",
+      "source": "Web2Lead.html",
+      "reason": "utility/test page"
+    }
+  ],
+  "unmappedSitemapRoutes": [
+    {
+      "loc": "https://effortz.com/our-services/",
+      "route": "/our-services",
+      "lastmod": "2025-04-22T06:21:50+00:00",
+      "priority": "0.80"
+    },
+    {
+      "loc": "https://effortz.com/our-solutions/",
+      "route": "/our-solutions",
+      "lastmod": "2025-04-22T06:21:50+00:00",
+      "priority": "0.80"
+    },
+    {
+      "loc": "https://effortz.com/images/gallery/Pandemic_Solutions.pdf/",
+      "route": "/images/gallery/Pandemic_Solutions.pdf",
+      "lastmod": "2020-07-11T16:15:30+00:00",
+      "priority": "0.51"
+    }
+  ],
+  "sourceSelection": {
+    "/": {
+      "source": "index.aspx",
+      "reason": "sitemap"
+    },
+    "/about-us": {
+      "source": "about-us.aspx",
+      "reason": "sitemap"
+    },
+    "/clients": {
+      "source": "clients.aspx",
+      "reason": "sitemap"
+    },
+    "/job-openings": {
+      "source": "job-openings.aspx",
+      "reason": "sitemap"
+    },
+    "/faq": {
+      "source": "faq.aspx",
+      "reason": "sitemap"
+    },
+    "/become-a-partner": {
+      "source": "become-a-partner.aspx",
+      "reason": "sitemap"
+    },
+    "/quality-policy": {
+      "source": "quality-policy.aspx",
+      "reason": "sitemap"
+    },
+    "/privacy-statement": {
+      "source": "privacy-statement.aspx",
+      "reason": "sitemap"
+    },
+    "/service/robotic-process-automation-rpa": {
+      "source": "service/robotic-process-automation-rpa.aspx",
+      "reason": "sitemap"
+    },
+    "/service/wordpress-website": {
+      "source": "service/wordpress-website.aspx",
+      "reason": "sitemap"
+    },
+    "/service/digital-marketing": {
+      "source": "service/digital-marketing.aspx",
+      "reason": "sitemap"
+    },
+    "/service/it-outsourcing": {
+      "source": "service/it-outsourcing.aspx",
+      "reason": "sitemap"
+    },
+    "/service/network-security": {
+      "source": "service/network-security.aspx",
+      "reason": "sitemap"
+    },
+    "/service/cyber-security": {
+      "source": "service/cyber-security.aspx",
+      "reason": "sitemap"
+    },
+    "/service/UAE-web-hosting-solutions": {
+      "source": "service/UAE-web-hosting-solutions.aspx",
+      "reason": "sitemap"
+    },
+    "/service/ar-development": {
+      "source": "service/ar-development.aspx",
+      "reason": "sitemap"
+    },
+    "/service/website-design-seo": {
+      "source": "service/website-design-seo.aspx",
+      "reason": "sitemap"
+    },
+    "/service/migration-to-oracle-cloud": {
+      "source": "service/migration-to-oracle-cloud.aspx",
+      "reason": "sitemap"
+    },
+    "/service/legacy-to-latest-migration": {
+      "source": "service/legacy-to-latest-migration.aspx",
+      "reason": "sitemap"
+    },
+    "/service/mobile-applications-development": {
+      "source": "service/mobile-applications-development.aspx",
+      "reason": "sitemap"
+    },
+    "/service/salesforce_consulting_services": {
+      "source": "service/salesforce_consulting_services.aspx",
+      "reason": "sitemap"
+    },
+    "/service/on-demand-apps": {
+      "source": "service/on-demand-apps.aspx",
+      "reason": "sitemap"
+    },
+    "/enterprise-resource-planning": {
+      "source": "enterprise-resource-planning.aspx",
+      "reason": "sitemap"
+    },
+    "/service/hybrid-application-development": {
+      "source": "service/hybrid-application-development.aspx",
+      "reason": "sitemap"
+    },
+    "/service/best_data_recovery_software": {
+      "source": "service/best_data_recovery_software.aspx",
+      "reason": "sitemap"
+    },
+    "/service/SharePoint-Solutions-Partner": {
+      "source": "service/SharePoint-Solutions-Partner.aspx",
+      "reason": "sitemap"
+    },
+    "/service/intelligent-automation-workflow": {
+      "source": "service/intelligent-automation-workflow.aspx",
+      "reason": "sitemap"
+    },
+    "/service/offshore-development-outsourcing": {
+      "source": "service/offshore-development-outsourcing.aspx",
+      "reason": "sitemap"
+    },
+    "/service/intelligent-content-automation": {
+      "source": "service/intelligent-content-automation.aspx",
+      "reason": "sitemap"
+    },
+    "/service/AI_SafeEye_Solutions": {
+      "source": "service/AI_SafeEye_Solutions.aspx",
+      "reason": "sitemap"
+    },
+    "/technology-updates": {
+      "source": "technology-updates.aspx",
+      "reason": "sitemap"
+    },
+    "/contact-us": {
+      "source": "contact-us.aspx",
+      "reason": "sitemap"
+    },
+    "/what-to-consider-when-moving-to-cloud": {
+      "source": "what-to-consider-when-moving-to-cloud.aspx",
+      "reason": "sitemap"
+    },
+    "/strategy-trends-marketing-plan": {
+      "source": "strategy-trends-marketing-plan.aspx",
+      "reason": "sitemap"
+    },
+    "/seo-expertise-tips": {
+      "source": "seo-expertise-tips.aspx",
+      "reason": "sitemap"
+    },
+    "/hire-a-digital-marketing-agency": {
+      "source": "hire-a-digital-marketing-agency.aspx",
+      "reason": "sitemap"
+    },
+    "/service/CCTV-security-solutions-abudhabi-uae": {
+      "source": "service/CCTV-security-solutions-abudhabi-uae.aspx",
+      "reason": "sitemap"
+    },
+    "/intelligent-automation-workflow": {
+      "source": "intelligent-automation-workflow.aspx",
+      "reason": "sitemap"
+    },
+    "/mobile-app-development-companies-in-uae": {
+      "source": "mobile-app-development-companies-in-uae.aspx",
+      "reason": "sitemap"
+    },
+    "/service/web-solutions": {
+      "source": "service/web-solutions.aspx",
+      "reason": "sitemap"
+    },
+    "/service/kofax-workflow-automation": {
+      "source": "service/kofax-workflow-automation.aspx",
+      "reason": "sitemap"
+    },
+    "/service/web-hosting-solutions": {
+      "source": "service/web-hosting-solutions.aspx",
+      "reason": "sitemap"
+    },
+    "/client-testimonials": {
+      "source": "client-testimonials.aspx",
+      "reason": "sitemap"
+    },
+    "/digitalmarketing-for-small-business": {
+      "source": "digitalmarketing-for-small-business.aspx",
+      "reason": "sitemap"
+    },
+    "/rpa-for-small-business": {
+      "source": "rpa-for-small-business.aspx",
+      "reason": "sitemap"
+    },
+    "/next-generation-wifi-6": {
+      "source": "next-generation-wifi-6.aspx",
+      "reason": "sitemap"
+    },
+    "/search-engine-optimization": {
+      "source": "search-engine-optimization.aspx",
+      "reason": "sitemap"
+    },
+    "/search-engine-marketing": {
+      "source": "search-engine-marketing.aspx",
+      "reason": "sitemap"
+    },
+    "/social-media-optimization": {
+      "source": "social-media-optimization.aspx",
+      "reason": "sitemap"
+    },
+    "/social-media-marketing": {
+      "source": "social-media-marketing.aspx",
+      "reason": "sitemap"
+    },
+    "/service/CCTV-security-supplier-uae": {
+      "source": "service/CCTV-security-supplier-uae.aspx",
+      "reason": "sitemap"
+    },
+    "/service/salesforce-partner-in-abudhabi": {
+      "source": "service/salesforce-partner-in-abudhabi.aspx",
+      "reason": "sitemap"
+    },
+    "/service/pandemic-solutions": {
+      "source": "service/pandemic-solutions.aspx",
+      "reason": "sitemap"
+    },
+    "/cctv-security-solutions-abudhabi": {
+      "source": "cctv-security-solutions-abudhabi.aspx",
+      "reason": "sitemap"
+    },
+    "/wordpress-websites-abudhabi": {
+      "source": "wordpress-websites-abudhabi.aspx",
+      "reason": "sitemap"
+    },
+    "/cloud-erp-software-2024": {
+      "source": "cloud-erp-software-2024.aspx",
+      "reason": "sitemap"
+    },
+    "/best-erp-software-in-uae": {
+      "source": "best-erp-software-in-uae.aspx",
+      "reason": "sitemap"
+    },
+    "/linkedin-message-templates": {
+      "source": "linkedin-message-templates.aspx",
+      "reason": "sitemap"
+    },
+    "/aws-migration-steps-to-cloud": {
+      "source": "aws-migration-steps-to-cloud.aspx",
+      "reason": "sitemap"
+    },
+    "/when-to-use-hybridapps": {
+      "source": "when-to-use-hybridapps.aspx",
+      "reason": "sitemap"
+    },
+    "/ai-driven-smart-wifi": {
+      "source": "ai-driven-smart-wifi.aspx",
+      "reason": "sitemap"
+    },
+    "/advantages-of-whatsapp-business-chatbot": {
+      "source": "advantages-of-whatsapp-business-chatbot.aspx",
+      "reason": "sitemap"
+    },
+    "/rpa-in-business-transaction-services": {
+      "source": "rpa-in-business-transaction-services.aspx",
+      "reason": "sitemap"
+    },
+    "/how-to-allow-pop-ups-only-for-trusted-websites-in-chrome": {
+      "source": "how-to-allow-pop-ups-only-for-trusted-websites-in-chrome.aspx",
+      "reason": "sitemap"
+    },
+    "/stop-wasting-your-money-on-google-ads-budget": {
+      "source": "stop-wasting-your-money-on-google-ads-budget.aspx",
+      "reason": "sitemap"
+    },
+    "/create-new-business-leads-with-chatbots": {
+      "source": "create-new-business-leads-with-chatbots.aspx",
+      "reason": "sitemap"
+    },
+    "/feature-restrictions-microsoft-sql-server-edition": {
+      "source": "feature-restrictions-microsoft-sql-server-edition.aspx",
+      "reason": "sitemap"
+    },
+    "/how-can-virtual-reality-change-us": {
+      "source": "how-can-virtual-reality-change-us.aspx",
+      "reason": "sitemap"
+    },
+    "/add-contact-button-instagram": {
+      "source": "add-contact-button-instagram.aspx",
+      "reason": "sitemap"
+    },
+    "/add-website-browsers-trusted-sites-windows-os": {
+      "source": "add-website-browsers-trusted-sites-windows-os.aspx",
+      "reason": "sitemap"
+    },
+    "/mobile-marketing-strategy-and-trends": {
+      "source": "mobile-marketing-strategy-and-trends.aspx",
+      "reason": "sitemap"
+    },
+    "/big-data-analytics": {
+      "source": "big-data-analytics.aspx",
+      "reason": "sitemap"
+    },
+    "/mobile-application-vs-mobile-web-version": {
+      "source": "mobile-application-vs-mobile-web-version.aspx",
+      "reason": "sitemap"
+    },
+    "/mobile-version-website": {
+      "source": "mobile-version-website.aspx",
+      "reason": "sitemap"
+    },
+    "/what-to-ask-a-client-before-you-start-their-project": {
+      "source": "what-to-ask-a-client-before-you-start-their-project.aspx",
+      "reason": "sitemap"
+    },
+    "/test-your-offer-and-price-and-be-creative": {
+      "source": "test-your-offer-and-price-and-be-creative.aspx",
+      "reason": "sitemap"
+    },
+    "/cyber-security": {
+      "source": "cyber-security.aspx",
+      "reason": "sitemap"
+    },
+    "/how-to-protect-your-organization-against-cybercrime": {
+      "source": "how-to-protect-your-organization-against-cybercrime.aspx",
+      "reason": "sitemap"
+    },
+    "/cybersecurity-service-provider-uae": {
+      "source": "cybersecurity-service-provider-uae.aspx",
+      "reason": "sitemap"
+    },
+    "/advantages-advanced-erp-software": {
+      "source": "advantages-advanced-ERP-software.aspx",
+      "reason": "sitemap"
+    },
+    "/make-your-app-better-than-the-rest-with-4-tips": {
+      "source": "make-your-app-better-than-the-rest-with-4-tips.aspx",
+      "reason": "sitemap"
+    },
+    "/how-can-a-web-development-company-in-the-uae-benefit-a-business": {
+      "source": "how-can-a-web-development-company-in-the-uae-benefit-a-business.aspx",
+      "reason": "sitemap"
+    },
+    "/advantages-of-native-mobile-app-development": {
+      "source": "advantages-of-native-mobile-app-development.aspx",
+      "reason": "sitemap"
+    },
+    "/erp-software-in-abu-dhabi": {
+      "source": "erp-software-in-abu-dhabi.aspx",
+      "reason": "sitemap"
+    },
+    "/best-erp-solutions-businesses": {
+      "source": "best-erp-solutions-businesses.aspx",
+      "reason": "sitemap"
+    },
+    "/quick-ways-to-find-the-top-seo-companies": {
+      "source": "quick-ways-to-find-the-top-seo-companies.aspx",
+      "reason": "sitemap"
+    },
+    "/best-web-design-company-uae": {
+      "source": "best-web-design-company-uae.aspx",
+      "reason": "sitemap"
+    },
+    "/best-UAE-web-hosting-solutions-provider": {
+      "source": "best-UAE-web-hosting-solutions-provider.aspx",
+      "reason": "sitemap"
+    },
+    "/mobile-applications-trends-UAE-2023": {
+      "source": "mobile-applications-trends-UAE-2023.aspx",
+      "reason": "sitemap"
+    },
+    "/types-of-SEO-services-you-need-to-succeed": {
+      "source": "types-of-SEO-services-you-need-to-succeed.aspx",
+      "reason": "sitemap"
+    },
+    "/Local-SEO-Services-UAE": {
+      "source": "Local-SEO-Services-UAE.aspx",
+      "reason": "sitemap"
+    },
+    "/how-to-choose-right-social-media-marketing-agency": {
+      "source": "how-to-choose-right-social-media-marketing-agency.aspx",
+      "reason": "sitemap"
+    },
+    "/seo-abudhabi": {
+      "source": "seo-abudhabi.aspx",
+      "reason": "sitemap"
+    },
+    "/erp-software-uae": {
+      "source": "erp-software-uae.aspx",
+      "reason": "sitemap"
+    },
+    "/IT-software-companies-abudhabi": {
+      "source": "IT-software-companies-abudhabi.aspx",
+      "reason": "sitemap"
+    },
+    "/erp-software-security-myth": {
+      "source": "erp-software-security-myth.aspx",
+      "reason": "sitemap"
+    },
+    "/cloud-erp-software-abudhabi": {
+      "source": "cloud-erp-software-abudhabi.aspx",
+      "reason": "sitemap"
+    },
+    "/iot_sensors_industries_erp": {
+      "source": "iot_sensors_industries_erp.aspx",
+      "reason": "sitemap"
+    },
+    "/cctv_security_system_uae": {
+      "source": "cctv_security_system_uae.aspx",
+      "reason": "sitemap"
+    },
+    "/ERP-implementation-challenges": {
+      "source": "ERP-implementation-challenges.aspx",
+      "reason": "sitemap"
+    },
+    "/service/AWS_Consulting_Migration_Services": {
+      "source": "service/AWS_Consulting_Migration_Services.aspx",
+      "reason": "sitemap"
+    },
+    "/employee-monitoring-software": {
+      "source": "employee-monitoring-software.aspx",
+      "reason": "sitemap"
+    },
+    "/terminal-server-monitering": {
+      "source": "terminal-server-monitering.aspx",
+      "reason": "sitemap"
+    },
+    "/service/ai-ecommerce": {
+      "source": "service/ai-ecommerce.aspx",
+      "reason": "sitemap"
+    },
+    "/accu360": {
+      "source": "accu360.html",
+      "reason": "top-level public page"
+    },
+    "/advantages-advanced-ERP-software": {
+      "source": "advantages-advanced-ERP-software.aspx",
+      "reason": "top-level public page"
+    },
+    "/ai-agent-recruiter": {
+      "source": "ai-agent-recruiter.aspx",
+      "reason": "top-level public page"
+    },
+    "/Asset-Management-Software": {
+      "source": "Asset-Management-Software.aspx",
+      "reason": "top-level public page"
+    },
+    "/asset3": {
+      "source": "asset3.html",
+      "reason": "top-level public page"
+    },
+    "/digital-transformation-m365": {
+      "source": "digital-transformation-m365.aspx",
+      "reason": "top-level public page"
+    },
+    "/how-much-do-digital-marketing-services-in-uae-cost": {
+      "source": "how-much-do-digital-marketing-services-in-uae-cost.aspx",
+      "reason": "top-level public page"
+    },
+    "/how-much-do-mobile-app-development-services-in-uae-cost": {
+      "source": "how-much-do-mobile-app-development-services-in-uae-cost.aspx",
+      "reason": "top-level public page"
+    },
+    "/how-to-choose-hr-software-abu-dhabi-for-your-business-needs": {
+      "source": "how-to-choose-hr-software-abu-dhabi-for-your-business-needs.aspx",
+      "reason": "top-level public page"
+    },
+    "/how-to-choose-the-right-website-design-company-in-abu-dhabi": {
+      "source": "how-to-choose-the-right-website-design-company-in-abu-dhabi.aspx",
+      "reason": "top-level public page"
+    },
+    "/how-to-find-the-best-web-development-company-in-abu-dhabi": {
+      "source": "how-to-find-the-best-web-development-company-in-abu-dhabi.aspx",
+      "reason": "top-level public page"
+    },
+    "/hybrid-application-development": {
+      "source": "hybrid-application-development.aspx",
+      "reason": "top-level public page"
+    },
+    "/mri2": {
+      "source": "mri2.html",
+      "reason": "top-level public page"
+    },
+    "/newpage": {
+      "source": "newpage.aspx",
+      "reason": "top-level public page"
+    },
+    "/service/codetwo-email-signature-for-365": {
+      "source": "service/codetwo-email-signature-for-365.aspx",
+      "reason": "service public page"
+    },
+    "/service/codetwo-email-signatures-for-365": {
+      "source": "service/codetwo-email-signatures-for-365.aspx",
+      "reason": "service public page"
+    },
+    "/service/eCommerce": {
+      "source": "service/eCommerce.aspx",
+      "reason": "service public page"
+    },
+    "/service/enterprise-resource-planning": {
+      "source": "service/enterprise-resource-planning.aspx",
+      "reason": "service public page"
+    },
+    "/service/mobile-solutions": {
+      "source": "service/mobile-solutions.aspx",
+      "reason": "service public page"
+    },
+    "/service/offshore-development": {
+      "source": "service/offshore-development.aspx",
+      "reason": "service public page"
+    },
+    "/service/online-marketing": {
+      "source": "service/online-marketing.aspx",
+      "reason": "service public page"
+    },
+    "/service/salesforce-partner-in-sharjah": {
+      "source": "service/salesforce-partner-in-sharjah.aspx",
+      "reason": "service public page"
+    },
+    "/service/web-development": {
+      "source": "service/web-development.aspx",
+      "reason": "service public page"
+    },
+    "/sharepoint-consulting-migration": {
+      "source": "sharepoint-consulting-migration.aspx",
+      "reason": "top-level public page"
+    },
+    "/sharepoint-services": {
+      "source": "sharepoint-services.aspx",
+      "reason": "top-level public page"
+    },
+    "/technology-updates1": {
+      "source": "technology-updates1.aspx",
+      "reason": "top-level public page"
+    },
+    "/wallet-hr": {
+      "source": "wallet-hr.aspx",
+      "reason": "top-level public page"
+    },
+    "/web-hosting-solutions": {
+      "source": "web-hosting-solutions.aspx",
+      "reason": "top-level public page"
+    },
+    "/which-hosting-services-in-uae-offer-the-best-features": {
+      "source": "which-hosting-services-in-uae-offer-the-best-features.aspx",
+      "reason": "top-level public page"
+    },
+    "/which-it-services-company-in-uae-suits-your-business-needs": {
+      "source": "which-it-services-company-in-uae-suits-your-business-needs.aspx",
+      "reason": "top-level public page"
+    },
+    "/which-web-development-company-suits-for-your-abu-dhabi-business": {
+      "source": "which-web-development-company-suits-for-your-abu-dhabi-business.aspx",
+      "reason": "top-level public page"
+    },
+    "/who-provides-managed-sharepoint-services-in-texas": {
+      "source": "who-provides-managed-sharepoint-services-in-texas.aspx",
+      "reason": "top-level public page"
+    },
+    "/why-use-an-it-outsourcing-company-in-uae-for-rpa-services": {
+      "source": "why-use-an-it-outsourcing-company-in-uae-for-rpa-services.aspx",
+      "reason": "top-level public page"
+    },
+    "/wordpress-website-development-services": {
+      "source": "wordpress-website-development-services.aspx",
+      "reason": "top-level public page"
+    }
+  },
+  "correctedCanonicals": [
+    {
+      "route": "/service/salesforce-services",
+      "liveCanonical": "https://effortz.com/service/CCTV-security-solutions-abudhabi-uae/",
+      "correctedCanonical": "https://effortz.com/service/salesforce-services/"
+    }
+  ],
+  "liveDuplicateRoutes": [
+    {
+      "route": "/",
+      "originalLoc": "http://effortz.com/"
+    },
+    {
+      "route": "/service/offshore-development-outsourcing",
+      "originalLoc": "https://effortz.com/service/offshore-development-outsourcing"
+    },
+    {
+      "route": "/contact-us",
+      "originalLoc": "https://effortz.com/contact-us/?Subject=On_Premises_Migration_to_OCI"
+    },
+    {
+      "route": "/contact-us",
+      "originalLoc": "https://effortz.com/contact-us/?Subject=Oracle_Database_Migration_to_OCI"
+    },
+    {
+      "route": "/contact-us",
+      "originalLoc": "https://effortz.com/contact-us/?Subject=JD_Edwards_Migration_to_OCI"
+    },
+    {
+      "route": "/contact-us",
+      "originalLoc": "https://effortz.com/contact-us/?Subject=Oracle_EBS_suite_Migrate_to_OCI"
+    },
+    {
+      "route": "/contact-us",
+      "originalLoc": "https://effortz.com/contact-us/?Subject=JD_Edward_Zero_cost_Migrate_to_OCI"
+    },
+    {
+      "route": "/contact-us",
+      "originalLoc": "https://effortz.com/contact-us/?Subject=Peoplesoft_Zero_cost_Migrate_to_OCI"
+    },
+    {
+      "route": "/service/salesforce-services",
+      "originalLoc": "https://effortz.com/service/salesforce-services"
+    },
+    {
+      "route": "/intelligent-automation-workflow",
+      "originalLoc": "https://effortz.com/intelligent-automation-workflow"
+    },
+    {
+      "route": "/contact-us",
+      "originalLoc": "https://effortz.com/contact-us"
+    },
+    {
+      "route": "/why-use-an-it-outsourcing-company-in-uae-for-rpa-services",
+      "originalLoc": "https://effortz.com/why-use-an-it-outsourcing-company-in-uae-for-rpa-services/"
+    },
+    {
+      "route": "/service/SharePoint-Solutions-Partner",
+      "originalLoc": "https://effortz.com/service/SharePoint-Solutions-Partner"
+    },
+    {
+      "route": "/service/intelligent-automation-workflow",
+      "originalLoc": "https://effortz.com/service/intelligent-automation-workflow"
+    },
+    {
+      "route": "/sharepoint-services",
+      "originalLoc": "https://effortz.com/sharepoint-services/"
+    },
+    {
+      "route": "/about-us",
+      "originalLoc": "http://effortz.com/about-us/"
+    },
+    {
+      "route": "/clients",
+      "originalLoc": "http://effortz.com/clients/"
+    },
+    {
+      "route": "/job-openings",
+      "originalLoc": "http://effortz.com/job-openings/"
+    },
+    {
+      "route": "/faq",
+      "originalLoc": "http://effortz.com/faq/"
+    },
+    {
+      "route": "/become-a-partner",
+      "originalLoc": "http://effortz.com/become-a-partner/"
+    },
+    {
+      "route": "/quality-policy",
+      "originalLoc": "http://effortz.com/quality-policy/"
+    },
+    {
+      "route": "/privacy-statement",
+      "originalLoc": "http://effortz.com/privacy-statement/"
+    },
+    {
+      "route": "/our-services",
+      "originalLoc": "http://effortz.com/our-services/"
+    },
+    {
+      "route": "/service/robotic-process-automation-rpa",
+      "originalLoc": "http://effortz.com/service/robotic-process-automation-rpa/"
+    },
+    {
+      "route": "/service/it-outsourcing",
+      "originalLoc": "http://effortz.com/service/it-outsourcing/"
+    },
+    {
+      "route": "/service/cyber-security",
+      "originalLoc": "http://effortz.com/service/cyber-security/"
+    },
+    {
+      "route": "/service/UAE-web-hosting-solutions",
+      "originalLoc": "http://effortz.com/service/UAE-web-hosting-solutions/"
+    },
+    {
+      "route": "/service/web-development",
+      "originalLoc": "http://effortz.com/service/web-development/"
+    },
+    {
+      "route": "/service/digital-marketing",
+      "originalLoc": "http://effortz.com/service/digital-marketing/"
+    },
+    {
+      "route": "/service/wordpress-website",
+      "originalLoc": "http://effortz.com/service/wordpress-website/"
+    },
+    {
+      "route": "/service/CCTV-security-solutions-abudhabi-uae",
+      "originalLoc": "http://effortz.com/service/CCTV-security-solutions-abudhabi-uae/"
+    },
+    {
+      "route": "/service/web-solutions",
+      "originalLoc": "http://effortz.com/service/web-solutions/"
+    },
+    {
+      "route": "/service/migration-to-oracle-cloud",
+      "originalLoc": "http://effortz.com/service/migration-to-oracle-cloud/"
+    },
+    {
+      "route": "/service/legacy-to-latest-migration",
+      "originalLoc": "http://effortz.com/service/legacy-to-latest-migration/"
+    },
+    {
+      "route": "/service/offshore-development-outsourcing",
+      "originalLoc": "http://effortz.com/service/offshore-development-outsourcing/"
+    },
+    {
+      "route": "/service/salesforce-services",
+      "originalLoc": "http://effortz.com/service/salesforce-services/"
+    },
+    {
+      "route": "/our-solutions",
+      "originalLoc": "http://effortz.com/our-solutions/"
+    },
+    {
+      "route": "/enterprise-resource-planning",
+      "originalLoc": "http://effortz.com/enterprise-resource-planning/"
+    },
+    {
+      "route": "/wallet-hr",
+      "originalLoc": "http://effortz.com/wallet-hr/"
+    },
+    {
+      "route": "/ai-agent-recruiter",
+      "originalLoc": "http://effortz.com/ai-agent-recruiter/"
+    },
+    {
+      "route": "/service/AI_SafeEye_Solutions",
+      "originalLoc": "http://effortz.com/service/AI_SafeEye_Solutions/"
+    },
+    {
+      "route": "/service/mobile-applications-development",
+      "originalLoc": "http://effortz.com/service/mobile-applications-development/"
+    },
+    {
+      "route": "/service/hybrid-application-development",
+      "originalLoc": "http://effortz.com/service/hybrid-application-development/"
+    },
+    {
+      "route": "/service/SharePoint-Solutions-Partner",
+      "originalLoc": "http://effortz.com/service/SharePoint-Solutions-Partner/"
+    },
+    {
+      "route": "/service/intelligent-content-automation",
+      "originalLoc": "http://effortz.com/service/intelligent-content-automation/"
+    },
+    {
+      "route": "/Asset-Management-Software",
+      "originalLoc": "http://effortz.com/Asset-Management-Software/"
+    },
+    {
+      "route": "/employee-monitoring-software",
+      "originalLoc": "http://effortz.com/employee-monitoring-software/"
+    },
+    {
+      "route": "/service/intelligent-automation-workflow",
+      "originalLoc": "http://effortz.com/service/intelligent-automation-workflow/"
+    },
+    {
+      "route": "/service/best-data-recovery-software",
+      "originalLoc": "http://effortz.com/service/best-data-recovery-software/"
+    },
+    {
+      "route": "/service/codetwo-email-signatures-for-365",
+      "originalLoc": "http://effortz.com/service/codetwo-email-signatures-for-365/"
+    },
+    {
+      "route": "/technology-updates",
+      "originalLoc": "http://effortz.com/technology-updates/"
+    },
+    {
+      "route": "/contact-us",
+      "originalLoc": "http://effortz.com/contact-us/"
+    },
+    {
+      "route": "/service/network-security",
+      "originalLoc": "http://effortz.com/service/network-security/"
+    },
+    {
+      "route": "/what-to-consider-when-moving-to-cloud",
+      "originalLoc": "http://effortz.com/what-to-consider-when-moving-to-cloud/"
+    },
+    {
+      "route": "/strategy-trends-marketing-plan",
+      "originalLoc": "http://effortz.com/strategy-trends-marketing-plan/"
+    },
+    {
+      "route": "/seo-expertise-tips",
+      "originalLoc": "http://effortz.com/seo-expertise-tips/"
+    },
+    {
+      "route": "/who-provides-managed-sharepoint-services-in-texas",
+      "originalLoc": "http://effortz.com/who-provides-managed-sharepoint-services-in-texas/"
+    },
+    {
+      "route": "/intelligent-automation-workflow",
+      "originalLoc": "http://effortz.com/intelligent-automation-workflow/"
+    },
+    {
+      "route": "/mobile-app-development-companies-in-uae",
+      "originalLoc": "http://effortz.com/mobile-app-development-companies-in-uae/"
+    },
+    {
+      "route": "/service/wordpress-website",
+      "originalLoc": "https://effortz.com/service/wordpress-website"
+    },
+    {
+      "route": "/contact-us",
+      "originalLoc": "https://effortz.com/contact-us/?Subject=Stop_Wasting_Your_Money_On_GoogleAdsBudget"
+    },
+    {
+      "route": "/service/website-design-seo",
+      "originalLoc": "http://effortz.com/service/website-design-seo/"
+    },
+    {
+      "route": "/service/offshore-development-outsourcing",
+      "originalLoc": "http://effortz.com/service/offshore-development-outsourcing"
+    },
+    {
+      "route": "/client-testimonials",
+      "originalLoc": "http://effortz.com/client-testimonials/"
+    },
+    {
+      "route": "/digitalmarketing-for-small-business",
+      "originalLoc": "http://effortz.com/digitalmarketing-for-small-business/"
+    },
+    {
+      "route": "/rpa-for-small-business",
+      "originalLoc": "http://effortz.com/rpa-for-small-business/"
+    },
+    {
+      "route": "/next-generation-wifi-6",
+      "originalLoc": "http://effortz.com/next-generation-wifi-6/"
+    },
+    {
+      "route": "/search-engine-optimization",
+      "originalLoc": "http://effortz.com/search-engine-optimization/"
+    },
+    {
+      "route": "/search-engine-marketing",
+      "originalLoc": "http://effortz.com/search-engine-marketing/"
+    },
+    {
+      "route": "/social-media-optimization",
+      "originalLoc": "http://effortz.com/social-media-optimization/"
+    },
+    {
+      "route": "/social-media-marketing",
+      "originalLoc": "http://effortz.com/social-media-marketing/"
+    },
+    {
+      "route": "/service/aws-consulting-migration-services",
+      "originalLoc": "http://effortz.com/service/aws-consulting-migration-services/"
+    },
+    {
+      "route": "/terminal-server-monitering",
+      "originalLoc": "http://effortz.com/terminal-server-monitering/"
+    },
+    {
+      "route": "/service/ai-ecommerce",
+      "originalLoc": "http://effortz.com/service/ai-ecommerce/"
+    },
+    {
+      "route": "/service/ar-development",
+      "originalLoc": "http://effortz.com/service/ar-development/"
+    },
+    {
+      "route": "/how-much-do-mobile-app-development-services-in-uae-cost",
+      "originalLoc": "http://effortz.com/how-much-do-mobile-app-development-services-in-uae-cost/"
+    },
+    {
+      "route": "/how-much-do-digital-marketing-services-in-uae-cost",
+      "originalLoc": "http://effortz.com/how-much-do-digital-marketing-services-in-uae-cost/"
+    },
+    {
+      "route": "/why-use-an-it-outsourcing-company-in-uae-for-rpa-services",
+      "originalLoc": "http://effortz.com/why-use-an-it-outsourcing-company-in-uae-for-rpa-services/"
+    },
+    {
+      "route": "/how-to-find-the-best-web-development-company-in-abu-dhabi",
+      "originalLoc": "http://effortz.com/how-to-find-the-best-web-development-company-in-abu-dhabi/"
+    },
+    {
+      "route": "/which-it-services-company-in-uae-suits-your-business-needs",
+      "originalLoc": "http://effortz.com/which-it-services-company-in-uae-suits-your-business-needs/"
+    },
+    {
+      "route": "/how-to-choose-hr-software-abu-dhabi-for-your-business-needs",
+      "originalLoc": "http://effortz.com/how-to-choose-hr-software-abu-dhabi-for-your-business-needs/"
+    },
+    {
+      "route": "/how-to-choose-the-right-website-design-company-in-abu-dhabi",
+      "originalLoc": "http://effortz.com/how-to-choose-the-right-website-design-company-in-abu-dhabi/"
+    },
+    {
+      "route": "/which-web-development-company-suits-for-your-abu-dhabi-business",
+      "originalLoc": "http://effortz.com/which-web-development-company-suits-for-your-abu-dhabi-business/"
+    },
+    {
+      "route": "/which-hosting-services-in-uae-offer-the-best-features",
+      "originalLoc": "http://effortz.com/which-hosting-services-in-uae-offer-the-best-features/"
+    },
+    {
+      "route": "/why-use-an-it-outsourcing-company-in-uae-for-rpa-Services",
+      "originalLoc": "http://effortz.com/why-use-an-it-outsourcing-company-in-uae-for-rpa-Services/"
+    },
+    {
+      "route": "/cctv-security-solutions-abudhabi",
+      "originalLoc": "http://effortz.com/cctv-security-solutions-abudhabi/"
+    },
+    {
+      "route": "/cloud-erp-software-2024",
+      "originalLoc": "http://effortz.com/cloud-erp-software-2024/"
+    },
+    {
+      "route": "/best-erp-software-in-uae",
+      "originalLoc": "http://effortz.com/best-erp-software-in-uae/"
+    },
+    {
+      "route": "/hire-a-digital-marketing-agency",
+      "originalLoc": "http://effortz.com/hire-a-digital-marketing-agency/"
+    },
+    {
+      "route": "/linkedin-message-templates",
+      "originalLoc": "http://effortz.com/linkedin-message-templates/"
+    },
+    {
+      "route": "/aws-migration-steps-to-cloud",
+      "originalLoc": "http://effortz.com/aws-migration-steps-to-cloud/"
+    },
+    {
+      "route": "/when-to-use-hybridapps",
+      "originalLoc": "http://effortz.com/when-to-use-hybridapps/"
+    },
+    {
+      "route": "/ai-driven-smart-wifi",
+      "originalLoc": "http://effortz.com/ai-driven-smart-wifi/"
+    },
+    {
+      "route": "/advantages-of-whatsapp-business-chatbot",
+      "originalLoc": "http://effortz.com/advantages-of-whatsapp-business-chatbot/"
+    },
+    {
+      "route": "/rpa-in-business-transaction-services",
+      "originalLoc": "http://effortz.com/rpa-in-business-transaction-services/"
+    },
+    {
+      "route": "/how-to-allow-pop-ups-only-for-trusted-websites-in-chrome",
+      "originalLoc": "http://effortz.com/how-to-allow-pop-ups-only-for-trusted-websites-in-chrome/"
+    },
+    {
+      "route": "/stop-wasting-your-money-on-google-ads-budget",
+      "originalLoc": "http://effortz.com/stop-wasting-your-money-on-google-ads-budget/"
+    },
+    {
+      "route": "/create-new-business-leads-with-chatbots",
+      "originalLoc": "http://effortz.com/create-new-business-leads-with-chatbots/"
+    },
+    {
+      "route": "/feature-restrictions-microsoft-sql-server-edition",
+      "originalLoc": "http://effortz.com/feature-restrictions-microsoft-sql-server-edition/"
+    },
+    {
+      "route": "/how-can-virtual-reality-change-us",
+      "originalLoc": "http://effortz.com/how-can-virtual-reality-change-us/"
+    },
+    {
+      "route": "/add-contact-button-instagram",
+      "originalLoc": "http://effortz.com/add-contact-button-instagram/"
+    },
+    {
+      "route": "/add-website-browsers-trusted-sites-windows-os",
+      "originalLoc": "http://effortz.com/add-website-browsers-trusted-sites-windows-os/"
+    },
+    {
+      "route": "/mobile-marketing-strategy-and-trends",
+      "originalLoc": "http://effortz.com/mobile-marketing-strategy-and-trends/"
+    },
+    {
+      "route": "/big-data-analytics",
+      "originalLoc": "http://effortz.com/big-data-analytics/"
+    },
+    {
+      "route": "/mobile-application-vs-mobile-web-version",
+      "originalLoc": "http://effortz.com/mobile-application-vs-mobile-web-version/"
+    },
+    {
+      "route": "/mobile-version-website",
+      "originalLoc": "http://effortz.com/mobile-version-website/"
+    },
+    {
+      "route": "/what-to-ask-a-client-before-you-start-their-project",
+      "originalLoc": "http://effortz.com/what-to-ask-a-client-before-you-start-their-project/"
+    },
+    {
+      "route": "/test-your-offer-and-price-and-be-creative",
+      "originalLoc": "http://effortz.com/test-your-offer-and-price-and-be-creative/"
+    },
+    {
+      "route": "/cyber-security",
+      "originalLoc": "http://effortz.com/cyber-security/"
+    },
+    {
+      "route": "/how-to-protect-your-organization-against-cybercrime",
+      "originalLoc": "http://effortz.com/how-to-protect-your-organization-against-cybercrime/"
+    },
+    {
+      "route": "/cybersecurity-service-provider-uae",
+      "originalLoc": "http://effortz.com/cybersecurity-service-provider-uae/"
+    },
+    {
+      "route": "/advantages-advanced-erp-software",
+      "originalLoc": "http://effortz.com/advantages-advanced-erp-software/"
+    },
+    {
+      "route": "/make-your-app-better-than-the-rest-with-4-tips",
+      "originalLoc": "http://effortz.com/make-your-app-better-than-the-rest-with-4-tips/"
+    },
+    {
+      "route": "/how-can-a-web-development-company-in-the-uae-benefit-a-business",
+      "originalLoc": "http://effortz.com/how-can-a-web-development-company-in-the-uae-benefit-a-business/"
+    },
+    {
+      "route": "/advantages-of-native-mobile-app-development",
+      "originalLoc": "http://effortz.com/advantages-of-native-mobile-app-development/"
+    },
+    {
+      "route": "/erp-software-in-abu-dhabi",
+      "originalLoc": "http://effortz.com/erp-software-in-abu-dhabi/"
+    },
+    {
+      "route": "/best-erp-solutions-businesses",
+      "originalLoc": "http://effortz.com/best-erp-solutions-businesses/"
+    },
+    {
+      "route": "/quick-ways-to-find-the-top-seo-companies",
+      "originalLoc": "http://effortz.com/quick-ways-to-find-the-top-seo-companies/"
+    },
+    {
+      "route": "/best-web-design-company-uae",
+      "originalLoc": "http://effortz.com/best-web-design-company-uae/"
+    },
+    {
+      "route": "/best-UAE-web-hosting-solutions-provider",
+      "originalLoc": "http://effortz.com/best-UAE-web-hosting-solutions-provider/"
+    },
+    {
+      "route": "/mobile-applications-trends-UAE-2023",
+      "originalLoc": "http://effortz.com/mobile-applications-trends-UAE-2023/"
+    },
+    {
+      "route": "/types-of-SEO-services-you-need-to-succeed",
+      "originalLoc": "http://effortz.com/types-of-SEO-services-you-need-to-succeed/"
+    },
+    {
+      "route": "/Local-SEO-Services-UAE",
+      "originalLoc": "http://effortz.com/Local-SEO-Services-UAE/"
+    }
+  ],
+  "liveBrokenAliases": [
+    {
+      "route": "/service/employee-monitoring-software",
+      "alias": "/employee-monitoring-software",
+      "title": "Page Not Found"
+    },
+    {
+      "route": "/SharePoint-Solutions-Partner",
+      "alias": "/service/SharePoint-Solutions-Partner",
+      "title": "Page Not Found"
+    },
+    {
+      "route": "/service/salesforce-consulting-services",
+      "alias": "/service/salesforce-services",
+      "title": "Page Not Found"
+    },
+    {
+      "route": "/service/employee-monitoring-software",
+      "alias": "/employee-monitoring-software",
+      "title": "Page Not Found"
+    }
+  ],
+  "liveNonHtmlSitemapAssets": [
+    {
+      "loc": "https://effortz.com/M365_transformation.pdf/",
+      "originalLoc": "https://effortz.com/M365_transformation.pdf",
+      "route": "/M365_transformation.pdf",
+      "lastmod": "2026-06-15",
+      "priority": "0.9"
+    }
+  ],
+  "liveExcludedBrokenPages": [
+    {
+      "route": "/wordpress-websites-abudhabi",
+      "title": "Page Not Found",
+      "url": "https://effortz.com/pagenotfound"
+    },
+    {
+      "route": "/service/mobile-solutions",
+      "title": "Page Not Found",
+      "url": "https://effortz.com/pagenotfound"
+    },
+    {
+      "route": "/service/offshore-development",
+      "title": "Page Not Found",
+      "url": "https://effortz.com/pagenotfound"
+    },
+    {
+      "route": "/wordpress-websites-abudhabi",
+      "title": "Page Not Found",
+      "url": "https://effortz.com/pagenotfound"
+    }
+  ],
+  "zipPageCount": 138,
+  "zipSitemapUrlCount": 108,
+  "liveRawSitemapUrlCount": 250,
+  "liveValidPageCount": 118,
+  "liveValidSitemapUrlCount": 118,
+  "liveAliases": {
+    "/": "/",
+    "/service/offshore-development-outsourcing": "/service/offshore-development-outsourcing",
+    "/contact-us": "/contact-us",
+    "/service/salesforce-services": "/service/salesforce-services",
+    "/service/employee-monitoring-software": "/employee-monitoring-software",
+    "/intelligent-automation-workflow": "/intelligent-automation-workflow",
+    "/why-use-an-it-outsourcing-company-in-uae-for-rpa-services": "/why-use-an-it-outsourcing-company-in-uae-for-rpa-services",
+    "/service/SharePoint-Solutions-Partner": "/service/SharePoint-Solutions-Partner",
+    "/service/intelligent-automation-workflow": "/service/intelligent-automation-workflow",
+    "/sharepoint-services": "/sharepoint-services",
+    "/SharePoint-Solutions-Partner": "/service/SharePoint-Solutions-Partner",
+    "/about-us": "/about-us",
+    "/clients": "/clients",
+    "/job-openings": "/job-openings",
+    "/faq": "/faq",
+    "/become-a-partner": "/become-a-partner",
+    "/quality-policy": "/quality-policy",
+    "/privacy-statement": "/privacy-statement",
+    "/our-services": "/our-services",
+    "/service/robotic-process-automation-rpa": "/service/robotic-process-automation-rpa",
+    "/service/it-outsourcing": "/service/it-outsourcing",
+    "/service/cyber-security": "/service/cyber-security",
+    "/service/UAE-web-hosting-solutions": "/service/UAE-web-hosting-solutions",
+    "/service/web-development": "/service/web-development",
+    "/service/digital-marketing": "/service/digital-marketing",
+    "/service/wordpress-website": "/service/wordpress-website",
+    "/service/CCTV-security-solutions-abudhabi-uae": "/service/CCTV-security-solutions-abudhabi-uae",
+    "/service/web-solutions": "/service/web-solutions",
+    "/service/migration-to-oracle-cloud": "/service/migration-to-oracle-cloud",
+    "/service/legacy-to-latest-migration": "/service/legacy-to-latest-migration",
+    "/our-solutions": "/our-solutions",
+    "/enterprise-resource-planning": "/enterprise-resource-planning",
+    "/wallet-hr": "/wallet-hr",
+    "/ai-agent-recruiter": "/ai-agent-recruiter",
+    "/service/AI_SafeEye_Solutions": "/service/AI_SafeEye_Solutions",
+    "/service/mobile-applications-development": "/service/mobile-applications-development",
+    "/service/hybrid-application-development": "/service/hybrid-application-development",
+    "/service/intelligent-content-automation": "/service/intelligent-content-automation",
+    "/Asset-Management-Software": "/Asset-Management-Software",
+    "/employee-monitoring-software": "/employee-monitoring-software",
+    "/service/best-data-recovery-software": "/service/best-data-recovery-software",
+    "/service/codetwo-email-signatures-for-365": "/service/codetwo-email-signatures-for-365",
+    "/technology-updates": "/technology-updates",
+    "/service/network-security": "/service/network-security",
+    "/what-to-consider-when-moving-to-cloud": "/what-to-consider-when-moving-to-cloud",
+    "/strategy-trends-marketing-plan": "/strategy-trends-marketing-plan",
+    "/seo-expertise-tips": "/seo-expertise-tips",
+    "/who-provides-managed-sharepoint-services-in-texas": "/who-provides-managed-sharepoint-services-in-texas",
+    "/mobile-app-development-companies-in-uae": "/mobile-app-development-companies-in-uae",
+    "/service/salesforce-consulting-services": "/service/salesforce-services",
+    "/service/website-design-seo": "/service/website-design-seo",
+    "/client-testimonials": "/client-testimonials",
+    "/digitalmarketing-for-small-business": "/digitalmarketing-for-small-business",
+    "/rpa-for-small-business": "/rpa-for-small-business",
+    "/next-generation-wifi-6": "/next-generation-wifi-6",
+    "/search-engine-optimization": "/search-engine-optimization",
+    "/search-engine-marketing": "/search-engine-marketing",
+    "/social-media-optimization": "/social-media-optimization",
+    "/social-media-marketing": "/social-media-marketing",
+    "/service/aws-consulting-migration-services": "/service/aws-consulting-migration-services",
+    "/terminal-server-monitering": "/terminal-server-monitering",
+    "/service/ai-ecommerce": "/service/ai-ecommerce",
+    "/service/ar-development": "/service/ar-development",
+    "/how-much-do-mobile-app-development-services-in-uae-cost": "/how-much-do-mobile-app-development-services-in-uae-cost",
+    "/how-much-do-digital-marketing-services-in-uae-cost": "/how-much-do-digital-marketing-services-in-uae-cost",
+    "/how-to-find-the-best-web-development-company-in-abu-dhabi": "/how-to-find-the-best-web-development-company-in-abu-dhabi",
+    "/which-it-services-company-in-uae-suits-your-business-needs": "/which-it-services-company-in-uae-suits-your-business-needs",
+    "/how-to-choose-hr-software-abu-dhabi-for-your-business-needs": "/how-to-choose-hr-software-abu-dhabi-for-your-business-needs",
+    "/how-to-choose-the-right-website-design-company-in-abu-dhabi": "/how-to-choose-the-right-website-design-company-in-abu-dhabi",
+    "/which-web-development-company-suits-for-your-abu-dhabi-business": "/which-web-development-company-suits-for-your-abu-dhabi-business",
+    "/which-hosting-services-in-uae-offer-the-best-features": "/which-hosting-services-in-uae-offer-the-best-features",
+    "/why-use-an-it-outsourcing-company-in-uae-for-rpa-Services": "/why-use-an-it-outsourcing-company-in-uae-for-rpa-Services",
+    "/cctv-security-solutions-abudhabi": "/cctv-security-solutions-abudhabi",
+    "/cloud-erp-software-2024": "/cloud-erp-software-2024",
+    "/best-erp-software-in-uae": "/best-erp-software-in-uae",
+    "/hire-a-digital-marketing-agency": "/hire-a-digital-marketing-agency",
+    "/linkedin-message-templates": "/linkedin-message-templates",
+    "/aws-migration-steps-to-cloud": "/aws-migration-steps-to-cloud",
+    "/when-to-use-hybridapps": "/when-to-use-hybridapps",
+    "/ai-driven-smart-wifi": "/ai-driven-smart-wifi",
+    "/advantages-of-whatsapp-business-chatbot": "/advantages-of-whatsapp-business-chatbot",
+    "/rpa-in-business-transaction-services": "/rpa-in-business-transaction-services",
+    "/how-to-allow-pop-ups-only-for-trusted-websites-in-chrome": "/how-to-allow-pop-ups-only-for-trusted-websites-in-chrome",
+    "/stop-wasting-your-money-on-google-ads-budget": "/stop-wasting-your-money-on-google-ads-budget",
+    "/create-new-business-leads-with-chatbots": "/create-new-business-leads-with-chatbots",
+    "/feature-restrictions-microsoft-sql-server-edition": "/feature-restrictions-microsoft-sql-server-edition",
+    "/how-can-virtual-reality-change-us": "/how-can-virtual-reality-change-us",
+    "/add-contact-button-instagram": "/add-contact-button-instagram",
+    "/add-website-browsers-trusted-sites-windows-os": "/add-website-browsers-trusted-sites-windows-os",
+    "/mobile-marketing-strategy-and-trends": "/mobile-marketing-strategy-and-trends",
+    "/big-data-analytics": "/big-data-analytics",
+    "/mobile-application-vs-mobile-web-version": "/mobile-application-vs-mobile-web-version",
+    "/mobile-version-website": "/mobile-version-website",
+    "/what-to-ask-a-client-before-you-start-their-project": "/what-to-ask-a-client-before-you-start-their-project",
+    "/test-your-offer-and-price-and-be-creative": "/test-your-offer-and-price-and-be-creative",
+    "/cyber-security": "/cyber-security",
+    "/how-to-protect-your-organization-against-cybercrime": "/how-to-protect-your-organization-against-cybercrime",
+    "/cybersecurity-service-provider-uae": "/cybersecurity-service-provider-uae",
+    "/advantages-advanced-erp-software": "/advantages-advanced-erp-software",
+    "/make-your-app-better-than-the-rest-with-4-tips": "/make-your-app-better-than-the-rest-with-4-tips",
+    "/how-can-a-web-development-company-in-the-uae-benefit-a-business": "/how-can-a-web-development-company-in-the-uae-benefit-a-business",
+    "/advantages-of-native-mobile-app-development": "/advantages-of-native-mobile-app-development",
+    "/erp-software-in-abu-dhabi": "/erp-software-in-abu-dhabi",
+    "/best-erp-solutions-businesses": "/best-erp-solutions-businesses",
+    "/quick-ways-to-find-the-top-seo-companies": "/quick-ways-to-find-the-top-seo-companies",
+    "/best-web-design-company-uae": "/best-web-design-company-uae",
+    "/best-UAE-web-hosting-solutions-provider": "/best-UAE-web-hosting-solutions-provider",
+    "/mobile-applications-trends-UAE-2023": "/mobile-applications-trends-UAE-2023",
+    "/types-of-SEO-services-you-need-to-succeed": "/types-of-SEO-services-you-need-to-succeed",
+    "/Local-SEO-Services-UAE": "/Local-SEO-Services-UAE"
+  },
+  "zipOnlyPagesExcludedFromSitemap": [
+    "/ERP-implementation-challenges",
+    "/accu360",
+    "/advantages-advanced-ERP-software",
+    "/asset3",
+    "/digital-transformation-m365",
+    "/hybrid-application-development",
+    "/mri2",
+    "/newpage",
+    "/service/AWS_Consulting_Migration_Services",
+    "/service/best_data_recovery_software",
+    "/service/codetwo-email-signature-for-365",
+    "/service/eCommerce",
+    "/service/enterprise-resource-planning",
+    "/service/kofax-workflow-automation",
+    "/service/mobile-solutions",
+    "/service/offshore-development",
+    "/service/online-marketing",
+    "/service/salesforce-partner-in-abudhabi",
+    "/service/salesforce-partner-in-sharjah",
+    "/service/salesforce_consulting_services",
+    "/service/web-hosting-solutions",
+    "/sharepoint-consulting-migration",
+    "/technology-updates1",
+    "/web-hosting-solutions",
+    "/wordpress-website-development-services",
+    "/wordpress-websites-abudhabi"
+  ],
+  "fixedMissingAssetReferences": [
+    {
+      "route": "/service/legacy-to-latest-migration",
+      "from": "/legacy/images/resource/legacy-image-1.jpg",
+      "to": "/legacy/images/resource/legacy-Image-1.jpg"
+    },
+    {
+      "route": "/service/legacy-to-latest-migration",
+      "from": "/legacy/images/resource/legacy-image-2.jpg",
+      "to": "/legacy/images/resource/legacy-Image-2.jpg"
+    },
+    {
+      "route": "/service/legacy-to-latest-migration",
+      "from": "/legacy/images/resource/legacy-image-3.jpg",
+      "to": "/legacy/images/resource/legacy-Image-3.jpg"
+    },
+    {
+      "route": "/service/legacy-to-latest-migration",
+      "from": "/legacy/images/resource/legacy-image-4.jpg",
+      "to": "/legacy/images/resource/legacy-Image-4.jpg"
+    },
+    {
+      "route": "/service/legacy-to-latest-migration",
+      "from": "/legacy/images/resource/legacy-image-5.jpg",
+      "to": "/legacy/images/resource/legacy-Image-5.jpg"
+    },
+    {
+      "route": "/service/legacy-to-latest-migration",
+      "from": "/legacy/images/resource/legacy-image-6.jpg",
+      "to": "/legacy/images/resource/legacy-Image-6.jpg"
+    },
+    {
+      "route": "/service/offshore-development-outsourcing",
+      "from": "/legacy/images/resource/it_outsource-new.jpg",
+      "to": "/legacy/images/resource/it_outsource-new.JPG"
+    },
+    {
+      "route": "/service/salesforce-services",
+      "from": "/legacy/service/images/logo.png",
+      "to": "/legacy/images/logo.png"
+    },
+    {
+      "route": "/service/salesforce-services",
+      "from": "/legacy/service/images/logo-2.png",
+      "to": "/legacy/images/icons/logo-2.png"
+    },
+    {
+      "route": "/our-solutions",
+      "from": "/legacy/images/resource/Asset-management.JPG",
+      "to": "/legacy/images/resource/Asset-management.jpg"
+    },
+    {
+      "route": "/service/codetwo-email-signatures-for-365",
+      "from": "/legacy/service/codetwo-email-signatures-for-365/images/feature-image-03-4k-5.webp",
+      "to": "/legacy/images/feature-image-03-4k-5.webp"
+    },
+    {
+      "route": "/technology-updates",
+      "from": "/legacy/images/resource/installing-CCTV-cameras.png",
+      "to": "/legacy/images/resource/installing-CCTV-cameras.PNG"
+    },
+    {
+      "route": "/technology-updates",
+      "from": "/legacy/images/resource/Website-Development-in-the-UAE.png",
+      "to": "/legacy/images/resource/Website-Development-in-the-UAE.PNG"
+    },
+    {
+      "route": "/technology-updates",
+      "from": "/legacy/images/best-image2.png",
+      "to": "/legacy/images/best-image2.PNG"
+    },
+    {
+      "route": "/technology-updates",
+      "from": "/legacy/images/capture1.png",
+      "to": "/legacy/images/Capture1.PNG"
+    },
+    {
+      "route": "/technology-updates",
+      "from": "/legacy/images/resource/customized-mob-sol.jpg",
+      "to": "/legacy/images/resource/customized-mob-sol.JPG"
+    },
+    {
+      "route": "/technology-updates",
+      "from": "/legacy/images/resource/Best-SEO-Services-in-UAE.png",
+      "to": "/legacy/images/resource/Best-SEO-Services-in-UAE.PNG"
+    },
+    {
+      "route": "/technology-updates",
+      "from": "/legacy/images/Capture-security-myth.png",
+      "to": "/legacy/images/Capture-security-myth.PNG"
+    },
+    {
+      "route": "/technology-updates",
+      "from": "/legacy/images/erp-software.png",
+      "to": "/legacy/images/erp-software.PNG"
+    },
+    {
+      "route": "/technology-updates",
+      "from": "/legacy/images/CCTV-technology security-systems.png",
+      "to": "/legacy/images/CCTV-technology security-systems.PNG"
+    },
+    {
+      "route": "/sharepoint-services",
+      "from": "/legacy/M365_transformation.pdf",
+      "to": "/legacy/M365_Transformation.pdf"
+    },
+    {
+      "route": "/service/website-design-seo",
+      "from": "/legacy/images/resource/web-design-company.png",
+      "to": "/legacy/images/resource/web-design-company.PNG"
+    },
+    {
+      "route": "/service/website-design-seo",
+      "from": "/legacy/images/resource/seo-in-uae.png",
+      "to": "/legacy/images/resource/seo-in-uae.PNG"
+    },
+    {
+      "route": "/cctv-security-solutions-abudhabi",
+      "from": "/legacy/images/resource/installing-CCTV-cameras.png",
+      "to": "/legacy/images/resource/installing-CCTV-cameras.PNG"
+    },
+    {
+      "route": "/cctv-security-solutions-abudhabi",
+      "from": "/legacy/images/resource/CCTV-solutions-in-the-Abu-Dhabi-UAE.png",
+      "to": "/legacy/images/resource/CCTV-solutions-in-the-Abu-Dhabi-UAE.PNG"
+    },
+    {
+      "route": "/cloud-erp-software-abudhabi",
+      "from": "/legacy/images/erp-software.png",
+      "to": "/legacy/images/erp-software.PNG"
+    },
+    {
+      "route": "/cloud-erp-software-abudhabi",
+      "from": "/legacy/images/Clouderp.png",
+      "to": "/legacy/images/Clouderp.PNG"
+    },
+    {
+      "route": "/best-erp-software-in-uae",
+      "from": "/legacy/images/best-Image.png",
+      "to": "/legacy/images/best-Image.PNG"
+    },
+    {
+      "route": "/best-erp-software-in-uae",
+      "from": "/legacy/images/best-image2.png",
+      "to": "/legacy/images/best-image2.PNG"
+    },
+    {
+      "route": "/cybersecurity-service-provider-uae",
+      "from": "/legacy/images/cybersecurity-provider.png",
+      "to": "/legacy/images/cybersecurity-provider.PNG"
+    },
+    {
+      "route": "/mobile-applications-trends-UAE-2023",
+      "from": "/legacy/images/resource/customized-mob-sol.jpg",
+      "to": "/legacy/images/resource/customized-mob-sol.JPG"
+    },
+    {
+      "route": "/types-of-SEO-services-you-need-to-succeed",
+      "from": "/legacy/images/resource/Best-SEO-Services-in-UAE.png",
+      "to": "/legacy/images/resource/Best-SEO-Services-in-UAE.PNG"
+    },
+    {
+      "route": "/erp-software-security-myth",
+      "from": "/legacy/images/Capture-security-myth.png",
+      "to": "/legacy/images/Capture-security-myth.PNG"
+    },
+    {
+      "route": "/iot_sensors_industries_erp",
+      "from": "/legacy/images/resource/iot_sensor_2.png",
+      "to": "/legacy/images/resource/iot_Sensor_2.png"
+    },
+    {
+      "route": "/cctv_security_system_uae",
+      "from": "/legacy/images/CCTV-technology security-systems.png",
+      "to": "/legacy/images/CCTV-technology security-systems.PNG"
+    },
+    {
+      "route": "/cctv_security_system_uae",
+      "from": "/legacy/images/CCTV-camera-solutions-in-UAE.png",
+      "to": "/legacy/images/CCTV-camera-solutions-in-UAE.PNG"
+    },
+    {
+      "route": "/service/pandemic-solutions",
+      "from": "/legacy/images/resource/plasmamoney.jpg",
+      "to": "/legacy/images/resource/Plasmamoney.jpg"
+    }
+  ],
+  "pendingLiveAssetReferences": [
+    {
+      "route": "/service/it-outsourcing",
+      "src": "/legacy/images/IT-Outsourcing-Accross-Country.jpeg",
+      "field": "images"
+    },
+    {
+      "route": "/service/it-outsourcing",
+      "src": "/legacy/images/IT-Help-Desk.png",
+      "field": "images"
+    },
+    {
+      "route": "/service/salesforce-services",
+      "src": "/legacy/images/salesforce-implementation-consulting-services.jpg",
+      "field": "images"
+    },
+    {
+      "route": "/service/intelligent-content-automation",
+      "src": "/legacy/images/ecm-and-dms-automation.jpg",
+      "field": "images"
+    },
+    {
+      "route": "/service/intelligent-automation-workflow",
+      "src": "/legacy/images/Workflows-with-Tungsten-Intelligent.jpg",
+      "field": "images"
+    },
+    {
+      "route": "/service/best-data-recovery-software",
+      "src": "/legacy/images/Stellar-Data-Recovery.jpeg",
+      "field": "images"
+    },
+    {
+      "route": "/service/codetwo-email-signatures-for-365",
+      "src": "/legacy/images/signature-added-directly-in-outlook-4k-1.mp4",
+      "field": "videos"
+    },
+    {
+      "route": "/technology-updates",
+      "src": "/legacy/images/What-Are-SharePoint-Development-Services-and-How-They-Work.png",
+      "field": "images"
+    }
+  ],
+  "removedMissingAssetReferences": [],
+  "downloadedLiveAssets": [
+    {
+      "src": "/legacy/images/IT-Help-Desk.png",
+      "url": "https://effortz.com/images/IT-Help-Desk.png",
+      "bytes": 402817
+    },
+    {
+      "src": "/legacy/images/IT-Outsourcing-Accross-Country.jpeg",
+      "url": "https://effortz.com/images/IT-Outsourcing-Accross-Country.jpeg",
+      "bytes": 1037593
+    },
+    {
+      "src": "/legacy/images/Stellar-Data-Recovery.jpeg",
+      "url": "https://effortz.com/images/Stellar-Data-Recovery.jpeg",
+      "bytes": 951775
+    },
+    {
+      "src": "/legacy/images/What-Are-SharePoint-Development-Services-and-How-They-Work.png",
+      "url": "https://effortz.com/images/What-Are-SharePoint-Development-Services-and-How-They-Work.png",
+      "bytes": 672607
+    },
+    {
+      "src": "/legacy/images/Workflows-with-Tungsten-Intelligent.jpg",
+      "url": "https://effortz.com/images/Workflows-with-Tungsten-Intelligent.jpg",
+      "bytes": 240347
+    },
+    {
+      "src": "/legacy/images/ecm-and-dms-automation.jpg",
+      "url": "https://effortz.com/images/ecm-and-dms-automation.jpg",
+      "bytes": 253983
+    },
+    {
+      "src": "/legacy/images/salesforce-implementation-consulting-services.jpg",
+      "url": "https://effortz.com/images/salesforce-implementation-consulting-services.jpg",
+      "bytes": 308708
+    }
+  ],
+  "failedLiveAssetDownloads": [
+    {
+      "src": "/legacy/images/signature-added-directly-in-outlook-4k-1.mp4",
+      "url": "https://effortz.com/images/signature-added-directly-in-outlook-4k-1.mp4",
+      "error": "ValueError('unexpected html response for asset https://effortz.com/images/signature-added-directly-in-outlook-4k-1.mp4')"
+    }
+  ],
+  "removedFailedLiveAssetReferences": [
+    {
+      "route": "/service/codetwo-email-signatures-for-365",
+      "src": "/legacy/images/signature-added-directly-in-outlook-4k-1.mp4",
+      "field": "videos"
+    }
+  ],
+  "sourceArchive": "/Users/ashreyanair/Desktop/efforts2/app/httpdocs.zip",
+  "liveSitemapUrl": "https://effortz.com/sitemap.xml",
+  "canonicalHost": "https://effortz.com",
+  "pageCount": 118,
+  "sitemapUrlCount": 118,
+  "publicAssetCount": 1690,
+  "publicAssetBytes": 611061167,
+  "assetExtensionCounts": {
+    ".css": 25,
+    ".eot": 6,
+    ".gif": 18,
+    ".ico": 2,
+    ".jpeg": 20,
+    ".jpg": 439,
+    ".js": 64,
+    ".mp4": 9,
+    ".pdf": 49,
+    ".png": 967,
+    ".svg": 25,
+    ".ttf": 6,
+    ".vcf": 27,
+    ".webp": 22,
+    ".woff": 6,
+    ".woff2": 5
+  },
+  "excludedTopLevelFolders": [
+    "Acme",
+    "Analytics",
+    "App_Code",
+    "GoogleLogin",
+    "bk_Globalconservationseries",
+    "demo",
+    "ngtc",
+    "service/bk"
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "theme": "DARK",
+  "archetype": "5 (Jewel & Luxury)",
+  "aesthetic_name": "Dark Cinematic AI",
+  "design_philosophy": "A high-end, dark-mode, cinematic enterprise experience that blends luxury minimalism with subtle sci-fi data-driven visual language. It feels expensive, trusted, and future-facing, moving beyond the standard 'SaaS' look into 'Awwwards-level' storytelling. Colors are anchored in deep midnight blue and void black, illuminated by the brand's Cobalt and Gold as ambient glows and sharp accents.",
+  "colors": {
+    "background": {
+      "primary": "#07090F",
+      "secondary": "#0B101A",
+      "surface": "#131A28",
+      "glass": "rgba(19, 26, 40, 0.6)"
+    },
+    "brand": {
+      "primary": "#2347ff",
+      "primary_glow": "rgba(35, 71, 255, 0.3)",
+      "secondary": "#c8954b",
+      "secondary_glow": "rgba(200, 149, 75, 0.2)"
+    },
+    "text": {
+      "primary": "#F8FAFC",
+      "secondary": "#94A3B8",
+      "accent": "#c8954b",
+      "muted": "#475569"
+    },
+    "border": {
+      "default": "rgba(255, 255, 255, 0.08)",
+      "highlight": "rgba(35, 71, 255, 0.4)",
+      "gold": "rgba(200, 149, 75, 0.3)"
+    }
+  },
+  "typography": {
+    "google_fonts_url": "https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500&family=JetBrains+Mono:wght@400;700&family=Outfit:wght@300;400;600;800&display=swap",
+    "fonts": {
+      "heading": "'Outfit', sans-serif",
+      "body": "'DM Sans', sans-serif",
+      "mono": "'JetBrains Mono', monospace"
+    },
+    "scale": {
+      "h1": "text-5xl md:text-6xl tracking-tighter font-extrabold",
+      "h2": "text-3xl md:text-4xl tracking-tight font-bold",
+      "h3": "text-2xl tracking-tight font-semibold",
+      "h4": "text-xl font-medium",
+      "body": "text-base md:text-lg leading-relaxed text-slate-300",
+      "small": "text-sm text-slate-400",
+      "overline": "text-xs uppercase tracking-[0.2em] font-mono text-[#c8954b]"
+    }
+  },
+  "spacing_and_layout": {
+    "philosophy": "Generous Spacing Philosophy (p-8 to p-32). High density for data cards, wide open spaces for storytelling.",
+    "bento_grid": "Grid-cols-1 md:grid-cols-8 lg:grid-cols-12 with gap-8. Mix tall, wide, and square cards to create tension and asymmetry.",
+    "section_padding": "py-24 md:py-32",
+    "container_padding": "px-6 md:px-12 max-w-7xl mx-auto"
+  },
+  "ui_patterns": {
+    "cards": "Dark glassmorphism (bg-[#131A28]/60 backdrop-blur-xl) with 1px border-white/5 and subtle inner shadow. On hover, introduce a tracing beam border or ambient cobalt glow.",
+    "buttons": "Primary: Solid Cobalt (#2347ff) with white text, no border radius (sharp edges) or very subtle rounded-md. Hover: Lifts up slightly with shadow-lg shadow-blue-500/20. Secondary: Transparent with 1px border-[#c8954b]/40 and gold text. Hover: bg-[#c8954b]/10.",
+    "hero_treatment": "Live OS / Command Center. Instead of a static image, use a dark cinematic 3D abstract background (hero_ai_command_center). A kinetic word-by-word reveal of the H1. A floating terminal/console bento card showing AI delivery stack with live active sessions sparkline.",
+    "navigation": "Sticky glass-blur navbar (backdrop-blur-xl bg-[#07090F]/70) with a mega-menu. Borders fade out.",
+    "magnetic_interactions": "CTAs and key icon cards should have pointer-tracked parallax to feel tactile and premium.",
+    "capability_marquee": "Massive outline text (text-8xl) running slowly in the background for high-energy sections, or an 'Editorial Ribbon' with JetBrains Mono, wide gaps (gap-24), very slow drift."
+  },
+  "motion_principles": {
+    "scroll": "Lenis smooth scrolling is mandatory for premium momentum.",
+    "reveal": "Staggered fade-up and slight scale-in (from 0.95 to 1) for lists and grids. Avoid heavy bouncy spring animations; use slow, cinematic easings (cubic-bezier(0.22, 1, 0.36, 1)).",
+    "parallax": "Images and backgrounds should move slightly slower than the scroll speed to create depth.",
+    "hover": "Elements don't just change color; light shifts across their surface (ambient glows, border highlights)."
+  },
+  "images": {
+    "hero": {
+      "url": "https://static.prod-images.emergentagent.com/jobs/77443379-01ab-4bcd-a3b7-99983e79a9d7/images/38f7d243856ca152aab74055c8db6702485c0fd2140bce8d69918745b7f7d395.png",
+      "alt": "AI Command Center glowing nodes",
+      "usage": "Main hero background, dark overlay bg-[#07090F]/50"
+    },
+    "services_bento": [
+      {
+        "service": "ERP Software",
+        "url": "https://static.prod-images.emergentagent.com/jobs/77443379-01ab-4bcd-a3b7-99983e79a9d7/images/5ac5ced95405ba8179bb5d3fa6055b027e0e2de868e726074dbbce65f34b15ed.png"
+      },
+      {
+        "service": "Mobile Apps",
+        "url": "https://static.prod-images.emergentagent.com/jobs/77443379-01ab-4bcd-a3b7-99983e79a9d7/images/9614690b853e174d62a2f3a3570962ed9ec6450449da90261f0783eb7e07d9b1.png"
+      },
+      {
+        "service": "ECM/DMS",
+        "url": "https://static.prod-images.emergentagent.com/jobs/77443379-01ab-4bcd-a3b7-99983e79a9d7/images/562e62152bd0d6a04a13cfe4d22162980626a839fe382554f055e175cc71682b.png"
+      },
+      {
+        "service": "Networking & Cloud",
+        "url": "https://static.prod-images.emergentagent.com/jobs/77443379-01ab-4bcd-a3b7-99983e79a9d7/images/62533cfe1c30ab0075711ecda35ea7ae4a494efbaf682f89f27ff79ec6cc0b5b.png"
+      }
+    ],
+    "workflow_notes": [
+      {
+        "title": "Marketing strategy",
+        "url": "https://static.prod-images.emergentagent.com/jobs/77443379-01ab-4bcd-a3b7-99983e79a9d7/images/28ba291864a6378d7b0fd6ace2f752d2cf65c0e09b58e7deddc5273ff8694e01.png"
+      },
+      {
+        "title": "Moving to cloud",
+        "url": "https://images.unsplash.com/photo-1721183186502-b82455f11c80?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1MDV8MHwxfHNlYXJjaHwxfHxjbG91ZCUyMGNvbXB1dGluZyUyMHNlcnZlciUyMHJvb20lMjBkYXJrfGVufDB8fHx8MTc3ODg1MzQyN3ww&ixlib=rb-4.1.0&q=85"
+      },
+      {
+        "title": "SEO",
+        "url": "https://images.unsplash.com/photo-1560472354-b33ff0c44a43?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njl8MHwxfHNlYXJjaHwxfHxzZW8lMjBkaWdpdGFsJTIwbWFya2V0aW5nJTIwZ3JhcGhzfGVufDB8fHx8MTc3ODg1MzQyN3ww&ixlib=rb-4.1.0&q=85"
+      }
+    ],
+    "company_overview": {
+      "url": "https://images.unsplash.com/photo-1670166151106-6b44797e4c4f?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2MzR8MHwxfHNlYXJjaHwzfHxidXNpbmVzcyUyMHByb2Zlc3Npb25hbHMlMjBtb2Rlcm4lMjBvZmZpY2UlMjBhYnUlMjBkaGFiaXxlbnwwfHx8fDE3Nzg4NTM0Mjd8MA&ixlib=rb-4.1.0&q=85",
+      "usage": "Abu Dhabi skyline / modern business context for About section"
+    },
+    "logos": {
+      "brand_primary": "/images/brand-logo-blue.png",
+      "brand_white": "/images/logo.png"
+    }
+  },
+  "instructions_to_main_agent": [
+    "Preserve all existing SEO tags and text content exactly as requested.",
+    "Apply 'data-testid' to all interactive elements for robust testing.",
+    "Use framer-motion for smooth staggered reveals on bento grids.",
+    "Ensure dark mode theme is enforced globally (avoid white backgrounds).",
+    "Keep Cobalt (#2347ff) and Gold (#c8954b) heavily featured as accents.",
+    "Construct the UI using semantic HTML and Tailwind. Add glassmorphism effects heavily."
+  ]
+}

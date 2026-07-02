@@ -1,0 +1,11 @@
+.git
+.gitignore
+.DS_Store
+
+node_modules/
+build/
+
+.env
+.env.*
+npm-debug.log
+yarn-error.log

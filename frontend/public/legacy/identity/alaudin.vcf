@@ -1,0 +1,19 @@
+BEGIN:VCARD
+VERSION:3.0
+FN;CHARSET=UTF-8:Alaudin Mehboobali
+N;CHARSET=UTF-8:Mehboobali;Alaudin;;;
+GENDER:M
+EMAIL;CHARSET=UTF-8;type=WORK,INTERNET:alaudin@effortz.com
+TEL;TYPE=WORK,VOICE:+971 56 222 3746
+ADR;CHARSET=UTF-8;TYPE=WORK:;;;Abu Dhabi;;;UAE
+TITLE;CHARSET=UTF-8:Client Relationship Manager
+ORG;CHARSET=UTF-8:Efforts Solutions P Ltd
+URL;CHARSET=UTF-8:https://effortz.com/identity/am
+URL;type=WORK;CHARSET=UTF-8:https://effortz.com/
+X-SOCIALPROFILE;TYPE=facebook:https://www.facebook.com/effortssolutions
+X-SOCIALPROFILE;TYPE=twitter:https://x.com/effortz
+X-SOCIALPROFILE;TYPE=linkedin:https://www.linkedin.com/company/effortz/
+X-SOCIALPROFILE;TYPE=instagram:https://www.instagram.com/effortssolutions/
+X-SOCIALPROFILE;TYPE=Safeye:https://safeye.ai/
+REV:2024-07-15T08:24:21.500Z
+END:VCARD

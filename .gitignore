@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Build output
+build/
+dist/
+frontend/build/
+
+# Runtime and caches
+.cache/
+*.log
+*.pyc
+__pycache__/
+.DS_Store
+
+# Environment and credential files
+.env
+.env.*
+*.env
+credentials.json
+*.pem
+*.key
+.credentials
+
+# Large local source archive
+httpdocs.zip
